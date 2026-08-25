@@ -1128,6 +1128,12 @@ properties:
 
       - items:
           - enum:
+              - qcom,nord-ride
+              - qcom,nord-rrd
+          - const: qcom,nord
+
+      - items:
+          - enum:
               - qcom,sm8750-mtp
               - qcom,sm8750-qrd
           - const: qcom,sm8750
