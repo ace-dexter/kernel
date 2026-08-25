@@ -949,6 +949,12 @@ properties:
 
       - items:
           - enum:
+              - qcom,sa8797p-ride
+              - qcom,sa8797p-rrd
+          - const: qcom,sa8797p
+
+      - items:
+          - enum:
               - qcom,lemans-evk
               - qcom,qcs9100-ride
               - qcom,qcs9100-ride-r3
