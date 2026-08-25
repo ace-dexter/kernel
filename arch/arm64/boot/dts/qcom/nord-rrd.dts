@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Copyright (c) 2026, Qualcomm Technologies, Inc. and/or its subsidiaries.
+ */
+
+/dts-v1/;
+
+#include "nord.dtsi"
+
+/ {
+	model = "Qualcomm SA8797P NordAU RRD Development Kit";
+	compatible = "qcom,sa8797p-rrd", "qcom,sa8797p";
+};
