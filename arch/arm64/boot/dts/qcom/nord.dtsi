@@ -262,7 +262,7 @@
 		reg = <0x0 0xa0000000 0x0 0x0>;
 	};
 
-	psci {
+	psci: psci {
 		compatible = "arm,psci-1.0";
 		method = "smc";
 	};
