@@ -1093,6 +1093,13 @@ properties:
               - sony,pdx215-generic
           - const: qcom,sm8350
 
+      - description: Qualcomm Technologies, Inc. Nord
+        items:
+          - enum:
+              - qcom,nord-ride
+              - qcom,nord-rrd
+          - const: qcom,nord
+
       - items:
           - enum:
               - qcom,sm8450-hdk
