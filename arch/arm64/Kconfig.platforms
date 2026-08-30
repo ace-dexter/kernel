@@ -327,6 +327,15 @@ config ARCH_QCOM
 	help
 	  This enables support for the ARMv8 based Qualcomm chipsets.
 
+config ARCH_NORD
+	tristate "Qualcomm Technologies, Inc. Nord"
+	depends on ARCH_QCOM
+	help
+	  This enables support for the Qualcomm Technologies, Inc. Nord SoC
+	  (SA8797P / NordAU). The Nord is an automotive-grade SoC featuring
+	  18 Oryon CPU cores in three symmetric clusters of six. Say Y or M
+	  if you have a Nord-based board such as the Ride or RRD platforms.
+
 config ARCH_REALTEK
 	bool "Realtek Platforms"
 	select RESET_CONTROLLER
