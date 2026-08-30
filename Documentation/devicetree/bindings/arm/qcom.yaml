@@ -923,6 +923,13 @@ properties:
               - qcom,qcs8300-ride
           - const: qcom,qcs8300
 
+      - description: Qualcomm Technologies, Inc. Nord
+        items:
+          - enum:
+              - qcom,nord-ride
+              - qcom,nord-rrd
+          - const: qcom,nord
+
       - items:
           - enum:
               - qcom,qcs615-ride
