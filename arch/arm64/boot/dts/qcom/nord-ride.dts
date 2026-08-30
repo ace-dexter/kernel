@@ -1,0 +1,14 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ */
+
+/dts-v1/;
+
+#include "nord.dtsi"
+
+/ {
+	model = "Qualcomm Technologies, Inc. Nord Ride";
+	compatible = "qcom,nord-ride", "qcom,nord";
+	chassis-type = "embedded";
+};
