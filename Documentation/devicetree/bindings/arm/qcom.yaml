@@ -975,6 +975,12 @@ properties:
 
       - items:
           - enum:
+              - qcom,nord-ride
+              - qcom,nord-rrd
+          - const: qcom,nord
+
+      - items:
+          - enum:
               - google,blueline
               - google,crosshatch
               - huawei,planck
