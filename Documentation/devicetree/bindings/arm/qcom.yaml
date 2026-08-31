@@ -81,6 +81,13 @@ properties:
               - fairphone,fp6
           - const: qcom,milos
 
+      - description: Qualcomm Technologies, Inc. Nord
+        items:
+          - enum:
+              - qcom,nord-ride
+              - qcom,nord-rrd
+          - const: qcom,nord
+
       - items:
           - enum:
               - microsoft,dempsey
