@@ -1134,6 +1134,12 @@ properties:
 
       - items:
           - enum:
+              - qcom,nord-ride
+              - qcom,nord-rrd
+          - const: qcom,nord
+
+      - items:
+          - enum:
               - qcom,x1e001de-devkit
           - const: qcom,x1e001de
           - const: qcom,x1e80100
