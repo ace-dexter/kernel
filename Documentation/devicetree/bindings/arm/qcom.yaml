@@ -78,6 +78,12 @@ properties:
 
       - items:
           - enum:
+              - qcom,nord-ride
+              - qcom,nord-rrd
+          - const: qcom,nord
+
+      - items:
+          - enum:
               - fairphone,fp6
           - const: qcom,milos
 
