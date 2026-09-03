@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ */
+
+/dts-v1/;
+
+#include "nord.dtsi"
+
+/ {
+	model = "Qualcomm Technologies, Inc. Nord Ride";
+	compatible = "qcom,nord-ride", "qcom,nord";
+};
+
+&reserved_memory {
+	system_cma: linux,cma {
+		compatible = "shared-dma-pool";
+		alloc-ranges = <0x0 0x0 0x0 0xffffffff>;
+		alignment = <0x0 0x400000>;
+		size = <0x0 0x2400000>;
+		linux,cma-default;
+		reusable;
+	};
+};
