@@ -267,7 +267,7 @@
 		method = "smc";
 	};
 
-	reserved-memory: reserved-memory {
+	reserved-memory {
 		#address-cells = <2>;
 		#size-cells = <2>;
 		ranges;
