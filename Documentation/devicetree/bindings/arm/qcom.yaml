@@ -302,6 +302,13 @@ properties:
               - xiaomi,sagit
           - const: qcom,msm8998
 
+      - description: Qualcomm Technologies, Inc. Nord
+        items:
+          - enum:
+              - qcom,nord-ride
+              - qcom,nord-rrd
+          - const: qcom,nord
+
       - items:
           - enum:
               - 8dev,jalapeno
