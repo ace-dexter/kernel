@@ -1132,6 +1132,13 @@ properties:
               - qcom,sm8750-qrd
           - const: qcom,sm8750
 
+      - description: Qualcomm Technologies, Inc. Nord
+        items:
+          - enum:
+              - qcom,nord-ride
+              - qcom,nord-rrd
+          - const: qcom,nord
+
       - items:
           - enum:
               - qcom,x1e001de-devkit
