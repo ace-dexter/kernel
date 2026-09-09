@@ -377,6 +377,13 @@ properties:
           - const: swir,wp8548
           - const: qcom,mdm9615
 
+      - description: Qualcomm Technologies, Inc. Nord
+        items:
+          - enum:
+              - qcom,nord-ride
+              - qcom,nord-rrd
+          - const: qcom,nord
+
       - description: Qualcomm Technologies, Inc. Robotics RB1
         items:
           - enum:
